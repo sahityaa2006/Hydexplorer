@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      text-align: center;
+    }
+    form {
+      max-width: 450px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    .radio-group, .checkbox-group {
+      margin-top: 5px;
+    }
+    .radio-group input, .checkbox-group input {
+      width: auto;
+      margin-right: 5px;
+    }
+    .btn-group {
+      margin-top: 15px;
+      display: flex;
+      justify-content: space-between;
+    }
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .submit-btn {
+      background-color: #4CAF50;
+      color: white;
+    }
+    .reset-btn {
+      background-color: #f44336;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Student Registration Form</h2>
+  <form>
+    <!-- Text Input -->
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <!-- Email Input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <!-- Password Input -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Create a password" required>
+
+    <!-- Radio Buttons (Gender) -->
+    <label>Gender:</label>
+    <div class="radio-group">
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label>
+    </div>
+
+    <!-- Checkbox (Courses Interested) -->
+    <label>Courses Interested:</label>
+    <div class="checkbox-group">
+      <input type="checkbox" id="course1" name="courses" value="CSE">
+      <label for="course1">CSE</label><br>
+      <input type="checkbox" id="course2" name="courses" value="ECE">
+      <label for="course2">ECE</label><br>
+      <input type="checkbox" id="course3" name="courses" value="MECH">
+      <label for="course3">MECH</label><br>
+      <input type="checkbox" id="course4" name="courses" value="CIVIL">
+      <label for="course4">CIVIL</label>
+    </div>
+
+    <!-- Dropdown (Department) -->
+    <label for="dept">Department:</label>
+    <select id="dept" name="dept">
+      <option value="">--Select Department--</option>
+      <option value="CSE">Computer Science</option>
+      <option value="ECE">Electronics</option>
+      <option value="EEE">Electrical</option>
+      <option value="MECH">Mechanical</option>
+      <option value="CIVIL">Civil</option>
+    </select>
+
+    <!-- Submit and Reset Buttons -->
+    <div class="btn-group">
+      <button type="submit" class="submit-btn">Submit</button>
+      <button type="re
